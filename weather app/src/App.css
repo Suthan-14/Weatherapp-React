@@ -1,0 +1,153 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-color: #edf1f5;
+ 
+}
+
+.continer{
+  border-radius: 10px;
+  background-color:#0135f2;
+  color: #edf1f5;
+  width: 350px;
+  padding: 20px;
+  
+}
+.input-field{
+  display: flex;
+  align-items: center;
+  border: 2px solid #edf1f5;
+  border-radius: 8px;
+  gap: 5px;
+  width: 100%;
+  z-index: 1;
+  overflow: hidden;
+  
+}
+
+.search{
+  margin-top:5px;
+  padding-right: 5px;
+  color: #edf1f5;
+  cursor: pointer;
+  
+}
+
+input{
+  border: none;
+  height: 30px;
+  flex: 1 ;
+  outline: none;
+  border-radius: 6px;
+  background-color: #edf1f5;
+  font-size: 16px;
+  text-align: center;
+}
+
+.image {
+ margin-top: 30px;
+  height: 200px;
+
+  text-align: center;
+}
+.image img{
+ 
+  width: 200px;
+  height: 200px;
+}
+
+.city,.temp,.cont{
+  padding: 4px;
+  text-align: center;
+  font-size: 35px;
+  text-transform:capitalize;
+
+}
+
+.temp{
+  font-weight: bolder;
+}
+
+.city{
+  font-size: 25px;
+}
+
+.cont{
+  color: #e0e000;
+  font-size: 20px;
+}
+
+.land{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  margin-top: 10px;
+  text-transform: capitalize;
+}
+
+.land div{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.land div span{
+  font-size: 18px;
+
+}
+
+.element,.land div span:nth-child(2){
+  font-size: 25px;
+  font-weight: bolder;
+  padding: 10px;
+}
+
+.footer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+
+}
+
+.humidity,.wind{
+  text-align: center;
+  font-size: 18px;
+}
+
+
+.icon{
+  font-size: 30px;
+}
+
+.element{
+  margin-top: 5px;
+}
+
+.copy{
+  text-align: center;
+  font-size: 15px;
+  padding: 20px;
+  text-transform: capitalize;
+  color: #edf1f5a9;
+
+}
+
+.copy span{
+  font-weight: bolder;
+  color: #e0e000b5;
+}
